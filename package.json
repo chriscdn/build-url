@@ -22,10 +22,10 @@
     "@chriscdn/type-guards": "^0.0.3"
   },
   "devDependencies": {
-    "@tsconfig/strictest": "^2.0.8",
-    "tsdown": "0.23.0",
+    "@tsconfig/strictest": "^2.0.9",
+    "tsdown": "0.23.10",
     "typescript": "^7.0.2",
-    "vitest": "^5.0.1"
+    "vitest": "^5.1.2"
   },
   "files": [
     "lib"
